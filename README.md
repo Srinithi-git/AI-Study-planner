@@ -112,6 +112,10 @@ npm start
 
 Frontend runs at: `http://localhost:3000`
 
+## Live Deployment
+
+- Frontend (Vercel): `https://frontend-mimph7psb-srinithis-projects-81009f56.vercel.app`
+
 ## API Endpoints
 
 Base URL: `http://localhost:8080/api`
