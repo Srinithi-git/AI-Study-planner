@@ -19,6 +19,8 @@ A full-stack AI-powered web app with:
 - AI: OpenAI Chat Completions API
 - PDF: Apache PDFBox
 
+ basic idea:  https://frontend-mimph7psb-srinithis-projects-81009f56.vercel.app
+
 ## Folder Structure
 
 ```text
