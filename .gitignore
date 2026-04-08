@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Java
+backend/target/
+*.class
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Logs / env
+*.log
+.env
+.env.*
