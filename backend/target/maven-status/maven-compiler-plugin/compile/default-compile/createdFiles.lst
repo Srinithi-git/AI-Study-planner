@@ -1,0 +1,16 @@
+com\aibusinessassistant\dto\DocumentInsightsResponse.class
+com\aibusinessassistant\AiBusinessAssistantApplication.class
+com\aibusinessassistant\dto\AskRequest.class
+com\aibusinessassistant\exception\PdfProcessingException.class
+com\aibusinessassistant\service\OpenAiService.class
+com\aibusinessassistant\dto\ChatRequest.class
+com\aibusinessassistant\exception\OpenAiException.class
+com\aibusinessassistant\service\StudyPlannerService.class
+com\aibusinessassistant\service\DocumentContextService.class
+com\aibusinessassistant\dto\ApiResponse.class
+com\aibusinessassistant\controller\AiController.class
+com\aibusinessassistant\exception\GlobalExceptionHandler.class
+com\aibusinessassistant\config\AppConfig.class
+com\aibusinessassistant\dto\StudyPlanRequest.class
+com\aibusinessassistant\service\PdfService.class
+com\aibusinessassistant\exception\DocumentNotUploadedException.class

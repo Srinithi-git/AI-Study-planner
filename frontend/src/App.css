@@ -1,0 +1,264 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.app-container.dark-mode {
+  background: #0b1220;
+  color: #f3f4f6;
+}
+
+.sidebar {
+  width: 260px;
+  background: #111827;
+  color: #fff;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin: 0 0 8px;
+}
+
+.nav-button {
+  text-align: left;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1f2937;
+  color: #e5e7eb;
+  cursor: pointer;
+}
+
+.nav-button.active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.main-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  gap: 12px;
+}
+
+.upload-section,
+.chat-window,
+.study-panel {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.app-container.dark-mode .upload-section,
+.app-container.dark-mode .chat-window,
+.app-container.dark-mode .study-panel,
+.app-container.dark-mode .study-card {
+  background: #111827;
+  color: #f3f4f6;
+  border-color: #374151;
+}
+
+.upload-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.upload-label {
+  font-weight: bold;
+}
+
+.chat-window {
+  flex: 1;
+  min-height: 400px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.message {
+  max-width: 80%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #2563eb;
+  color: #fff;
+}
+
+.message.bot {
+  align-self: flex-start;
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.app-container.dark-mode .message.bot {
+  background: #1f2937;
+  color: #f3f4f6;
+}
+
+.chat-input-area {
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input-area input,
+.study-form input,
+select {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.app-container.dark-mode .chat-input-area input,
+.app-container.dark-mode .study-form input,
+.app-container.dark-mode select {
+  background: #0f172a;
+  color: #f3f4f6;
+  border-color: #374151;
+}
+
+.study-panel {
+  padding: 16px;
+}
+
+.study-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto auto;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.study-form.compact {
+  grid-template-columns: 2fr 1fr 1fr auto auto;
+}
+
+.study-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.widget-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.widget-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px;
+  background: #f9fafb;
+}
+
+.app-container.dark-mode .widget-card {
+  background: #1f2937;
+  border-color: #374151;
+}
+
+.progress-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #e5e7eb;
+  overflow: hidden;
+}
+
+.progress-bar > div {
+  height: 100%;
+  background: #2563eb;
+}
+
+.inline-actions {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.muted-text {
+  color: #4b5563;
+  margin-top: 4px;
+}
+
+.app-container.dark-mode .muted-text {
+  color: #9ca3af;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .widget-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .study-form,
+  .study-form.compact {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .sidebar h2 {
+    display: none;
+  }
+
+  .nav-button {
+    white-space: nowrap;
+  }
+}
